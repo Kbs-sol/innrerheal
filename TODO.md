@@ -1,0 +1,6 @@
+# TODO
+
+- [x] Landing page: Build a polished, calm, modern and professional, fully responsive landing page with smooth, responsive animations, in the spirit of award-winning sites. Include a hero, services, therapist/about section, testimonials, FAQ, booking/contact, and a map. Use business-source images when appropriate; otherwise use tasteful placeholders. Use only verified information and clearly mark anything unconfirmed, including therapist credentials, fees, and session types.
+- [x] Verified research and source notes: Review the official website, Instagram, Justdial and Google Maps. Summarize services, contact details, hours, reviews and tone; list details that could not be verified. Clearly distinguish source disagreements and do not publish unverified claims as facts.
+- [x] Admin dashboard: Provide a usable demo admin dashboard to add, edit and remove services, testimonials, contact details, opening hours, and gallery images. Persist demo edits locally and make the database adapter replaceable for a later connection.
+- [x] Preview and responsive behavior: Keep the website and admin previewable now and responsive across mobile and desktop. Provide accessible navigation, forms and motion preferences.
