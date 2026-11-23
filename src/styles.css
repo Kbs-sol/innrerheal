@@ -43,3 +43,28 @@
 .instagram-preview:hover strong{transform:translateY(-3px)}
 @media(max-width:680px){.instagram-preview{min-height:300px;aspect-ratio:auto;padding:28px}.instagram-preview strong{font-size:clamp(36px,11vw,48px)}}
 @media(prefers-reduced-motion:reduce){.instagram-preview strong{transition:none}}
+
+
+/* Owner-supplied Innerheal wordmark and Maps gallery */
+:root{--clay:#78681e;--gold:#c6a239;--olive:#6b6e29;--teal:#24766e}
+.brand-logo{display:block;width:clamp(124px,11vw,150px);height:auto;max-height:76px;object-fit:contain}
+.site-footer .brand-logo{width:136px;max-height:69px}
+.maps-photo-credit{grid-template-columns:1.45fr .75fr;gap:7%}
+.visit-photo-gallery{display:grid;grid-template-columns:1.1fr .9fr;grid-template-rows:1fr 1fr;gap:12px;width:100%;height:390px;min-width:0}
+.visit-gallery-image{position:relative;min-width:0;min-height:0;margin:0;overflow:hidden;background:var(--paper2)}
+.visit-gallery-image-1{grid-row:1/span 2}
+.visit-gallery-image img{display:block;width:100%;height:100%;object-fit:cover}
+.visit-gallery-image-2 img{object-position:center 62%}
+.visit-gallery-image-3 img{object-position:center 52%}
+.visit-gallery-image figcaption{position:absolute;inset:auto 0 0;padding:13px 15px;background:linear-gradient(transparent,#102319d9);border-top:2px solid var(--gold);color:#fff;font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.visit-gallery-image-2 figcaption{border-top-color:var(--teal)}
+.visit-gallery-image-3 figcaption{border-top-color:var(--olive)}
+.maps-photo-credit .quiet-link{color:var(--teal)}
+@media(max-width:900px){
+  .maps-photo-credit{display:flex;flex-direction:column;align-items:stretch;gap:30px}
+  .visit-photo-gallery{grid-template-columns:1fr 1fr;grid-template-rows:minmax(205px,46vw) 145px;height:auto;gap:9px}
+  .visit-gallery-image-1{grid-column:1/-1;grid-row:auto}
+  .visit-gallery-image figcaption{padding:10px 11px;font-size:8px}
+  .brand-logo{width:126px;max-height:64px}
+  .site-footer .brand-logo{width:130px;max-height:66px}
+}

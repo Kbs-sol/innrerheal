@@ -42,8 +42,7 @@ const ExternalLink = ({ href, children, className = '', ariaLabel, title }) => <
 
 function BrandMark() {
   return <a className="brand" href="/" aria-label="Innerheal Therapy home">
-    <span className="brand-mark" aria-hidden="true"><span/><span/></span>
-    <span>innerheal<span className="brand-dot">.</span><small>THERAPY</small></span>
+    <img className="brand-logo" src="/images/innerheal-logo.png" alt="" width="640" height="323" decoding="async"/>
   </a>;
 }
 
@@ -237,6 +236,11 @@ function BookingPanel({ data }) {
 
 function VisitPage({ data }) {
   const { contact } = data;
+  const visitPhotos = [
+    { src: '/images/google-maps-business-photo.jpg', alt: 'A quiet therapy room with floor mats, cushions, singing bowls and seating.', caption: '01 — The sound room' },
+    { src: '/images/innerheal-sound-bowls.webp', alt: 'Singing bowls, candles and a plant arranged in the Innerheal Therapy Centre space.', caption: '02 — Singing bowls & light' },
+    { src: '/images/innerheal-room-cushions.webp', alt: 'Colourful floor cushions arranged in a spacious room at Innerheal Therapy Centre.', caption: '03 — A room to settle in' }
+  ];
   return <SiteLayout active="/visit/" contact={contact}><main>
     <PageBanner eyebrow="FIND YOUR WAY HERE" title={<>A space to<br/><em>arrive as you are.</em></>} lead="Innerheal Therapy Centre is in Banjara Hills, Hyderabad. Call, book a conversation, or open the location in Google Maps." image={data.gallery[0].src} imageAlt={data.gallery[0].alt}/>
     <section className="visit-page-details page-pad"><div className="visit-detail-copy"><Eyebrow number="01">THE CENTRE</Eyebrow><h2 className="display">Innerheal Therapy<br/><em>Centre.</em></h2><p className="visit-page-lead">A thoughtful place for therapy and emotional wellbeing, close to the centre of Hyderabad.</p><div className="visit-contact-list">
@@ -247,7 +251,15 @@ function VisitPage({ data }) {
     </div></div><div className="visit-map-visual"><iframe title="Google Maps location of Innerheal Therapy Centre, Banjara Hills, Hyderabad" src="https://www.google.com/maps?q=17.4264945%2C78.444474&z=16&output=embed" loading="lazy" referrerPolicy="no-referrer-when-downgrade"/><ExternalLink href={contact.mapUrl} className="map-directions-link"><span><b>Open the live pin</b><small>Innerheal Therapy Centre · Banjara Hills</small></span><ArrowUpRight size={18}/></ExternalLink></div></section>
     <section className="contact-ways page-pad"><div><Eyebrow number="02">REACH THE TEAM</Eyebrow><h2 className="display">No perfect words<br/><em>required.</em></h2><p>A short question about availability, fees or format is a good place to begin.</p></div><div className="contact-way-cards"><a href="tel:+917396435552"><span>01 · CALL</span><h3>+91 73964 35552</h3><p>Phone number shown on the current Google Maps profile.</p><ArrowUpRight size={17}/></a><ExternalLink href={contact.whatsappUrl}><span>02 · WHATSAPP</span><h3>Send a message</h3><p>Start with a simple question about the support you are looking for.</p><ArrowUpRight size={17}/></ExternalLink><ExternalLink href={contact.instagram}><span>03 · INSTAGRAM</span><h3>@innerhealtherapy</h3><p>See recent posts, reels and updates from the practice.</p><ArrowUpRight size={17}/></ExternalLink></div></section>
     <BookingPanel data={data}/>
-    <section className="maps-photo-credit page-pad"><img src={data.gallery[0].src} alt={data.gallery[0].alt} loading="lazy"/><div><Eyebrow>THE INNERHEAL SPACE</Eyebrow><h2 className="display">A room to<br/><em>take a breath.</em></h2><p>Photo shared by InnerHeal Therapy Centre on Google Maps.</p><ExternalLink href={contact.mapUrl} className="quiet-link">View the Google Maps profile <ArrowUpRight size={14}/></ExternalLink></div></section>
+    <section className="maps-photo-credit page-pad">
+      <div className="visit-photo-gallery" aria-label="Images of the Innerheal Therapy Centre">
+        {visitPhotos.map((photo, index) => <figure className={`visit-gallery-image visit-gallery-image-${index + 1}`} key={photo.src}>
+          <img src={photo.src} alt={photo.alt} loading="lazy" decoding="async"/>
+          <figcaption>{photo.caption}</figcaption>
+        </figure>)}
+      </div>
+      <div><Eyebrow>THE INNERHEAL SPACE</Eyebrow><h2 className="display">A room to<br/><em>take a breath.</em></h2><p>Photos shared by InnerHeal Therapy Centre on its Google Maps listing.</p><ExternalLink href={contact.mapUrl} className="quiet-link">View the Google Maps profile <ArrowUpRight size={14}/></ExternalLink></div>
+    </section>
   </main></SiteLayout>;
 }
 

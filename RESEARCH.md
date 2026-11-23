@@ -40,3 +40,10 @@ The completed [five-competitor SEO report](./COMPETITOR-SEO.md) compares Amaha, 
 ## Publication-domain check (22 November 2026)
 
 The owner-provided [official clinic domain](https://innerhealtherapy.com/) successfully serves the clinic’s existing single-page website and currently links visitors to the verified Tealfeed booking destination. The bound WebDev project’s current published host is `https://innerheal-usgqcpk4.manus.space`. The project configuration does not show the `.com` custom domain connected to this project. To avoid sending crawlers to a different, currently served site, this build keeps canonical and sitemap URLs on the bound project’s actual published host. Switch to `innerhealtherapy.com` only after its owner connects that domain to this project and this project serves the build there.
+
+
+## Owner-provided logo and visit-gallery reference (23 November 2026)
+
+The owner supplied the [Innerheal reference visit page](https://856hmxfop4i0n.space.mcode.io/visit/) and [logo image](https://856hmxfop4i0n.space.mcode.io/innerheal-logo.png). The reference page rendered enough image-gallery content to recover the transparent 640×323 “InnerHeal Therapy” wordmark and two distinct Google Maps listing photos: a singing-bowl detail and a cushion-room view. Its sound-room photo matches the Google Maps business image already used by this project, so it is not duplicated as an additional gallery image. The two distinct photos are cropped to remove partial bystanders; broken-image entries are excluded. The page attributes its gallery images to the clinic’s Google Maps listing; the updated Visit page retains visible attribution and links directly to the owner-supplied Maps location.
+
+The reference page’s CSS did not render during inspection, so its overall palette could not be verified. The update keeps the existing warm cream and deep green as the foundation, shifts the secondary clay accent toward muted gold, and uses restrained olive/teal details drawn from the logo rather than guessing at the reference page’s CSS colors.
