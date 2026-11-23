@@ -33,7 +33,7 @@ try {
     let html = shell
       .replace(/<title>[^<]*<\/title>/i, `<title>${esc(route.title)}</title>`)
       .replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?\s*>/i, `<meta name="description" content="${esc(route.description)}" />`)
-      .replace(/<div id="root"><\/div>/, `<div id="root">${markup}</div>`);
+      .replace(/<div id="root"><\/div>/, `<div id="root" data-prerendered="true">${markup}</div>`);
     const keywords = route.noindex ? '' : '<meta name="keywords" content="therapy in Hyderabad, therapist Banjara Hills, couples therapy Hyderabad, individual therapy Hyderabad, sound healing Hyderabad, counselling Hyderabad" />';
     const extra = `\n    <meta name="robots" content="${robots}" />\n    ${keywords}\n    <link rel="canonical" href="${esc(canonical)}" />\n    <meta property="og:type" content="${ogType}" />\n    <meta property="og:site_name" content="Innerheal Therapy" />\n    <meta property="og:title" content="${esc(route.title)}" />\n    <meta property="og:description" content="${esc(route.description)}" />\n    <meta property="og:url" content="${esc(canonical)}" />\n    <meta property="og:image" content="${origin}/images/google-maps-business-photo.jpg" />\n    <meta name="twitter:card" content="summary_large_image" />\n    <meta name="twitter:title" content="${esc(route.title)}" />\n    <meta name="twitter:description" content="${esc(route.description)}" />\n    <meta name="twitter:image" content="${origin}/images/google-maps-business-photo.jpg" />\n    ${structuredData}\n`;
     html = html.replace('</head>', `${extra}  </head>`);
