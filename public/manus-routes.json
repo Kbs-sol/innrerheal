@@ -1,1 +1,14 @@
-{"routes":[{"path":"/","title":"Innerheal Therapy — Home"},{"path":"/admin","title":"Innerheal Therapy — Demo dashboard"}]}
+{
+  "routes": [
+    { "path": "/", "title": "Innerheal Therapy — Home" },
+    { "path": "/services/", "title": "Therapy Services in Hyderabad" },
+    { "path": "/about/", "title": "About Innerheal Therapy" },
+    { "path": "/team/", "title": "Meet the Innerheal Team" },
+    { "path": "/visit/", "title": "Visit Innerheal Therapy Centre" },
+    { "path": "/journal/", "title": "Innerheal Journal" },
+    { "path": "/journal/first-therapy-session-hyderabad/", "title": "Your First Therapy Session in Hyderabad" },
+    { "path": "/journal/couples-therapy-hyderabad-conversation/", "title": "Couples Therapy in Hyderabad" },
+    { "path": "/journal/sound-healing-hyderabad-what-to-know/", "title": "Sound Healing in Hyderabad" },
+    { "path": "/admin/", "title": "Innerheal Therapy — Local Demo Dashboard" }
+  ]
+}

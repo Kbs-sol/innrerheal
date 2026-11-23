@@ -1,19 +1,32 @@
-# Innerheal Therapy — approved implementation plan
+# Innerheal Therapy — multipage refresh plan
 
-Blueprint approved. Build a premium single-page clinic site plus `/admin`, using a lightweight Vite/React front end without a database for now. Keep editable content in a typed/structured localStorage adapter with defaults in one data module and a replaceable repository interface. Public sections: hero, services, team, testimonials, FAQ, booking/contact, verified clinic location/map; admin CRUD/edit forms for services, testimonials, contact, hours, and gallery. Clearly label placeholder info and avoid invented contact channels, credentials, fees, or unverified reviews. Keep source mismatches visible rather than silently merging them.
+The existing approved project and calm editorial wellness design remain the base. The owner explicitly declined managed server/database capabilities; keep the project static. The admin is a browser-local demo, not password-protected. Do not embed the requested password in browser code. Leave a labelled Google Form booking hook until the owner supplies a form URL; retain the current verified Tealfeed booking link as the working option.
 
-## Project structure
-- `src/main.jsx`: routing between public site and `/admin`.
-- `src/App.jsx`: responsive public landing page, accessible navigation and sections.
-- `src/Admin.jsx`: dashboard tabs, forms, image URL/upload preview, save/reset actions.
-- `src/data.js`: verified seed data, source notes, localStorage-backed adapter.
-- `src/styles.css`: responsive type, colors, motion, layout, reduced-motion styles.
-- `public/manus-routes.json`: route manifest.
+## Implementation
+- Use React/Vite with static prerendering (`renderToString` at build time) to produce substantive initial HTML for each public route and route-specific metadata. Rehydrate for existing interactions; keep `/admin/` noindex. Build without a production application server.
+- Public routes: `/`, `/services/`, `/about/`, `/team/`, `/visit/`, `/journal/`, and three article routes for starting therapy, couples therapy, and sound healing. Add `/404.html` for unknown paths and update the route manifest, sitemap and robots file.
+- Retain the current editable localStorage adapter and add content fields for gallery/media, blog content, Maps links, WhatsApp redirect, and booking/form connection URL. All changes stay local to one browser.
+- Source visuals from official-site portraits, the owner-supplied October 2026 Maps photo (image captured July 2026, posted by the business account), and current official Instagram embeds or linked media. Use the owner-provided Maps identity/logo only if it resolves to an actual logo image; otherwise flag the unresolved asset and retain the custom mark.
+- Use verified Google Maps address and hours, rating/review counts with a date/source note, and exact user-supplied map link. Prefer the Maps Banjara Hills pin; do not claim the superseded/conflicting Film Nagar address as current. Make the phone-to-WhatsApp redirect available without claiming WhatsApp was independently verified.
 
-## Design
-Three tails alternatives: Mediterranean boutique calm (<0.10); editorial wellness journal (<0.10); clinical minimalism (<0.10). Choose editorial wellness journal. **Movement:** contemporary editorial wellness with tactile paper and quiet gallery spacing. **Principles:** gentle hierarchy, human warmth, clear provenance, generous breathing room. **Color:** warm chalk, deep forest, muted celadon, and clay accent signal steadiness without overmedicalizing. **Layout:** oversized left-aligned typography, asymmetrical image/text pairings, long editorial bands instead of identical cards. **Signature:** fine botanical linework, sun-disc/halo, tiny source/status chips. **Interaction:** reduced-friction anchor navigation, clear booking handoff, unobtrusive admin controls. **Animation:** restrained fade/slide reveals and hover lift; no scroll-jacking; honor reduced motion. **Typography:** elegant serif display (Georgia fallback) paired with system sans for body/UI; fluid type scale. **Essence:** a human-first Hyderabad therapy practice offering a grounded place to reconnect; warm, thoughtful, inclusive. **Voice:** intimate, steady, unhurried. Example: “A little more room to feel like yourself.” “Begin with a conversation.” **Wordmark:** lowercase innerheal paired with a hand-drawn halo/leaf mark. **Signature color:** deep botanical green.
+## SEO, AEO, GEO
+- Put meaningful page body content, canonical, description/title, Open Graph/Twitter metadata in each prerendered HTML file. Use the active published project host `https://innerheal-usgqcpk4.manus.space` for canonical/social URLs and the sitemap. The business domain `https://innerhealtherapy.com` still serves the existing website; use it for this project only after the owner connects it here. Avoid internal Preview URLs.
+- Add an XML sitemap and policy-consistent robots file; exclude `/admin/` and duplicate/demo URLs from indexing.
+- Add `MedicalBusiness`/`LocalBusiness` JSON-LD based only on Google Maps facts (name, location, telephone, hours, public profile URL); FAQ/Article markup only where visible page content supports it.
+- Build intent-matched service, clinician, location, and FAQ/blog pages. Use plain-language, locally relevant answers and non-clinical schema/claims. Avoid rankings, outcomes, credentials, prices, and actual-traffic claims unless verified.
+- Research five comparable Indian therapy/wellness brands and use their publicly observable SEO/conversion patterns as hypotheses, not proof of traffic. Incorporate a cited competitor report after research returns.
 
-## Implementation boundaries
-- Seed content must be attributable to official website or public listings; listing disagreements (address and hours) are shown as conflicting/unconfirmed, not reconciled by assumption.
-- Site is previewable, mobile/desktop responsive, and admin state persists locally only; mark demo mode and database connection as future work.
-- Booking uses the official live booking URL. Map directions open the supplied Film Nagar listing link, but confirm the official website address mismatch in a note.
+## Demo admin / booking boundary
+The dashboard remains static and browser-local. It will say clearly “Demo only—not access protected; do not store sensitive information.” Do not implement `admininnerpass` as client-side “security.” Booking continues to use the source-verified Tealfeed booking page; a separate Google Form embed/redirect remains an owner-configurable placeholder pending a URL. No booking submission or customer-data collection will be simulated.
+
+## Main modules
+- `src/App.jsx`: route selection and shared site shell/public home.
+- `src/InnerhealPages.jsx`: page layouts, service/team/location pages, article content.
+- `src/data.js`: service, contact, reviews, Maps/social media and blog records, demo adapter.
+- `src/Admin.jsx`: local dashboard with warning and media/content editing.
+- `src/styles.css`: existing visual system with responsive multipage styles.
+- `scripts/prerender.mjs`: emit route HTML with metadata and body markup at build.
+- `public/sitemap.xml`, `public/robots.txt`, `public/manus-routes.json`: public page discovery and route manifest.
+
+## Visual direction
+Retain the existing contemporary editorial wellness direction: generous space, warm paper, forest green and clay, serif display typography paired with clean sans-serif UI, asymmetrical imagery, fine botanical/halo motifs. Maintain subdued, respectful motion; honor reduced-motion preferences and keep navigation/buttons immediately usable.

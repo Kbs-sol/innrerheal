@@ -24,3 +24,19 @@ Session lengths, fees, clinician qualifications beyond the clinic’s published 
 - [Innerheal Instagram](https://www.instagram.com/innerhealtherapy/)
 - [Justdial listing](https://www.justdial.com/Hyderabad/Innerheal-Therapy-Above-Churrolto-Film-Nagar/040PXX40-XX40-240306060014-I5N9_BZDET)
 - [Google Maps profile](https://maps.app.goo.gl/EY1U6cniyGKidYsx8)
+
+
+## Supplied media review and official social posts (22 November 2026)
+
+The owner’s new location short link, [Google Maps directions](https://maps.app.goo.gl/UkuPF1GKgCx97nq98), resolves to InnerHeal Therapy Centre in Banjara Hills at approximately 17.4264945, 78.444474. The owner also supplied an individual [Google Maps photo URL](https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q_fbpIJihh7skbQaNCAKc2mP66mVwUt7s5m_YGvr1L2RsjngKUB9EJRHFaKd8G9WA_O7gbdp6_a67epM_JgBSS1gmu2ZwKWLucK7Uq_Nxh0vqBZNcL_-ZnNm5jFBk3_nUhdYwzBK06mL_X=w1600-h1200-k-no). The returned image is a clinic room with floor mats, cushions, singing bowls and seating. The Maps photo page identifies the business account as the poster in October 2026 and July 2026 as the image capture date. The downloaded image is used with a visible Google Maps/business-photo attribution.
+
+Three public posts from the official [Innerheal Instagram profile](https://www.instagram.com/innerhealtherapy/) were opened for page use. The [21 November 2026 retreat reel](https://www.instagram.com/reel/DgAagaqSLcr/) describes the final retreat day as a period of slowing down, self-expression, nature, creativity and connection. The [11 November 2026 retreat reel](https://www.instagram.com/reel/DfmzcvSOJBt/) describes Day 2 around emotions, courage and meaningful connections. The [26 October 2026 post](https://www.instagram.com/p/De9qP26te8k/) discusses grief and making space for emotions. The site uses designed cards with the original titles/captions and direct links to the posts on Instagram; it does not rehost social media. This avoids leaving blank third-party frames when Instagram blocks embeds.
+
+The owner’s supplied Maps identity link, [logo short URL](https://maps.app.goo.gl/HdZxaG7ZbWxzx9Up6), returned “Dynamic Link Not Found” when opened on 22 November 2026. No logo image could be retrieved from it. The site retains the existing custom Innerheal mark temporarily; a functioning logo asset/URL is still needed to replace it with the intended official logo.
+
+The completed [five-competitor SEO report](./COMPETITOR-SEO.md) compares Amaha, YourDOST, MindPeers, TheMindClan and Lissun. The evidence-backed implementation patterns used here are real local-service content, direct booking/contact routes, clinician and service pages, readable practical FAQs, and useful articles linked to service options. No competitor ranking, traffic, conversion or organic acquisition performance was measured.
+
+
+## Publication-domain check (22 November 2026)
+
+The owner-provided [official clinic domain](https://innerhealtherapy.com/) successfully serves the clinic’s existing single-page website and currently links visitors to the verified Tealfeed booking destination. The bound WebDev project’s current published host is `https://innerheal-usgqcpk4.manus.space`. The project configuration does not show the `.com` custom domain connected to this project. To avoid sending crawlers to a different, currently served site, this build keeps canonical and sitemap URLs on the bound project’s actual published host. Switch to `innerhealtherapy.com` only after its owner connects that domain to this project and this project serves the build there.
