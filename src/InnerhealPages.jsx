@@ -101,12 +101,15 @@ function TrustStrip({ data }) {
 function InstagramCard({ item }) {
   return <article className="instagram-card">
     <div className="instagram-card-head"><span><Instagram size={15}/> @innerhealtherapy</span><ExternalLink href={item.href} className="social-open">Open post <ArrowUpRight size={13}/></ExternalLink></div>
-    <ExternalLink href={item.href} className={`instagram-preview instagram-preview-${item.id}`} ariaLabel={`Open original Instagram ${item.type}: ${item.title}`}>
-      <span className="instagram-preview-kicker"><Instagram size={18}/> INNERHEAL ON INSTAGRAM</span>
-      <span className="instagram-preview-type">{item.type === 'reel' ? 'REEL' : 'POST'}</span>
-      <strong>{item.title}</strong>
-      <span className="instagram-preview-open">View original {item.type} <ArrowUpRight size={16}/></span>
-    </ExternalLink>
+    <div className="instagram-embed">
+      <ExternalLink href={item.href} className={`instagram-preview instagram-preview-${item.id}`} ariaLabel={`Open original Instagram ${item.type}: ${item.title}`}>
+        <span className="instagram-preview-kicker"><Instagram size={18}/> INNERHEAL ON INSTAGRAM</span>
+        <span className="instagram-preview-type">{item.type === 'reel' ? 'REEL' : 'POST'}</span>
+        <strong>{item.title}</strong>
+        <span className="instagram-preview-open">View original {item.type} <ArrowUpRight size={16}/></span>
+      </ExternalLink>
+      {item.embed && <iframe src={item.embed} title={`Instagram ${item.type} from Innerheal Therapy: ${item.title}`} loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowFullScreen referrerPolicy="strict-origin-when-cross-origin" onError={event => { event.currentTarget.style.display = 'none'; }}/>}
+    </div>
     <div className="instagram-caption"><span>{item.date} · {item.type === 'reel' ? 'Reel' : 'Post'}</span><h3>{item.title}</h3><p>{item.caption}</p></div>
   </article>;
 }

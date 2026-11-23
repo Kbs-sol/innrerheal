@@ -68,3 +68,10 @@
   .brand-logo{width:126px;max-height:64px}
   .site-footer .brand-logo{width:130px;max-height:66px}
 }
+
+
+/* Direct Instagram embeds with a branded fallback */
+.instagram-embed{position:relative;width:100%;height:min(100vw,390px);min-height:300px;overflow:hidden;background:#e1e8dc}
+.instagram-embed .instagram-preview{position:absolute;inset:0;z-index:1;width:100%;height:100%;min-height:0;aspect-ratio:auto;padding:clamp(24px,4vw,42px)}
+.instagram-embed iframe{position:absolute;inset:0;z-index:2;display:block;width:100%;height:100%;border:0;background:transparent}
+@media(max-width:680px){.instagram-embed{height:min(100vw,390px);min-height:300px}.instagram-embed .instagram-preview{min-height:300px;padding:28px}}
