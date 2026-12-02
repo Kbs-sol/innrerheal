@@ -75,3 +75,529 @@
 .instagram-embed .instagram-preview{position:absolute;inset:0;z-index:1;width:100%;height:100%;min-height:0;aspect-ratio:auto;padding:clamp(24px,4vw,42px)}
 .instagram-embed iframe{position:absolute;inset:0;z-index:2;display:block;width:100%;height:100%;border:0;background:transparent}
 @media(max-width:680px){.instagram-embed{height:min(100vw,390px);min-height:300px}.instagram-embed .instagram-preview{min-height:300px;padding:28px}}
+
+
+/* Innerheal brand system: trust blue, healing teal, care green, warm yellow. */
+:root {
+  --paper: #fbfaf6;
+  --paper2: #eff4f1;
+  --ink: #1f3a52;
+  --blue: #234f76;
+  --green: #185b46;
+  --green2: #2a735d;
+  --turquoise: #126d78;
+  --teal: #126d78;
+  --gold: #85630d;
+  --clay: #85630d;
+  --yellow: #f1c84e;
+  --olive: #486750;
+  --sage: #dce9e1;
+  --line: #d7e1e1;
+  --muted: #536778;
+}
+
+.site-shell {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.site-shell h1,
+.site-shell .display,
+.site-shell .article-body h2,
+.site-shell .journal-card h3 {
+  letter-spacing: -0.035em;
+}
+
+.site-shell h1 em,
+.site-shell .display em,
+.site-shell .article-header h1 em {
+  color: var(--turquoise);
+  font-style: normal;
+}
+
+.site-shell p {
+  color: var(--muted);
+  font-size: max(13px, 0.86em);
+  line-height: 1.75;
+}
+
+.site-shell small {
+  font-size: max(11px, 0.72em);
+}
+
+.site-shell :is(
+  .topline,
+  .section-kicker,
+  .trust-detail span,
+  .trust-rating > span,
+  .trust-rating > a,
+  .offering-category,
+  .journal-read-time,
+  .journal-card-top span,
+  .instagram-card-head > span,
+  .instagram-card-head .social-open,
+  .social-credit,
+  .footer-note,
+  .copyright,
+  .team-page-info > span,
+  .article-byline,
+  .breadcrumb,
+  .article-aside > *,
+  .article-section-number,
+  .source-caption,
+  .service-meta,
+  .home-image-credit,
+  .home-hero-micro,
+  .home-scroll,
+  .cta-bottom,
+  .form-status,
+  .google-form-panel-top > span,
+  .form-placeholder-button,
+  .review-source-note,
+  .review-card-mark > span,
+  .review-card figcaption span,
+  .review-card figcaption a,
+  .service-detail-number,
+  .visit-gallery-image figcaption
+) {
+  font-size: max(10px, 0.7em);
+}
+
+.site-shell .nav-wrap {
+  background: rgb(251 250 246 / 96%);
+  border-color: var(--line);
+}
+
+.site-shell .nav-links > a:not(.nav-book) {
+  color: var(--ink);
+}
+
+.site-shell .nav-links > a:hover,
+.site-shell .nav-links > a.active:not(.nav-book),
+.site-shell .quiet-link,
+.site-shell .text-link,
+.site-shell .visit-social-link,
+.site-shell .maps-photo-credit .quiet-link {
+  color: var(--blue);
+}
+
+.site-shell .nav-links .nav-book,
+.site-shell .button-dark,
+.site-shell .button-light,
+.site-shell .button-outline:hover,
+.site-shell .home-faq-item.expanded .home-faq-toggle {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+
+.site-shell .button-dark:hover,
+.site-shell .nav-links .nav-book:hover {
+  background: #183b5b;
+}
+
+.site-shell .button-outline {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.site-shell .button-outline:hover {
+  color: #fff;
+}
+
+.site-shell .home-hero h1 em,
+.site-shell .page-banner h1 em,
+.site-shell .article-header h1 em {
+  color: var(--turquoise);
+  font-style: normal;
+}
+
+.site-shell .home-hero-visual > img,
+.site-shell .page-banner-image img,
+.site-shell .home-person-photo img,
+.site-shell .team-page-photo img {
+  filter: saturate(0.94);
+}
+
+.site-shell .home-hero-visual:before,
+.site-shell .page-banner-image:before {
+  border-color: #8baea4;
+}
+
+.site-shell .home-image-stamp {
+  border: 1px solid var(--yellow);
+  transform: rotate(-5deg);
+}
+
+.site-shell .home-image-stamp i {
+  color: var(--blue);
+  font-style: normal;
+}
+
+.site-shell .home-image-stamp .stamp-sun {
+  color: var(--gold);
+  font-family: var(--sans);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+}
+
+.site-shell .trust-strip {
+  background: #e8f0f2;
+}
+
+.site-shell .trust-stars {
+  color: var(--gold);
+}
+
+.site-shell .home-intro,
+.site-shell .home-faq,
+.site-shell .services-faq-band {
+  background: #edf4f1;
+}
+
+.site-shell .home-people,
+.site-shell .about-bridge,
+.site-shell .contact-ways {
+  background: #eaf1e8;
+}
+
+.site-shell .home-social,
+.site-shell .related-journal {
+  background: #f3f5f0;
+}
+
+.site-shell .home-closing-cta {
+  background: #f4edcf;
+}
+
+.site-shell .review-band,
+.site-shell .booking-panel,
+.site-shell .about-cta-band {
+  background: var(--blue);
+}
+
+.site-shell .review-band .section-kicker,
+.site-shell .booking-panel .section-kicker,
+.site-shell .about-cta-band .section-kicker {
+  color: #f4d66f;
+}
+
+.site-shell .review-band .review-heading > p,
+.site-shell .booking-panel-copy > p,
+.site-shell .about-cta-band > p {
+  color: #e4edf1;
+}
+
+.site-shell .review-band .button-light {
+  background: #f1c84e;
+  border-color: #f1c84e;
+  color: #183b59;
+}
+
+.site-shell .review-card-mark,
+.site-shell .review-card-mark > span {
+  color: var(--gold);
+}
+
+.site-shell .review-card figcaption a {
+  color: var(--blue);
+}
+
+.site-shell .page-banner:not(.with-image) {
+  display: block;
+  min-height: 340px;
+  padding-top: 86px;
+  padding-bottom: 82px;
+  background: var(--paper2);
+}
+
+.site-shell .page-banner:not(.with-image) .page-banner-copy {
+  max-width: 900px;
+}
+
+.site-shell .page-banner:not(.with-image) .page-banner-copy h1 {
+  max-width: 870px;
+}
+
+.site-shell .service-detail-row {
+  grid-template-columns: 65px minmax(0, 1fr) 145px;
+}
+
+.site-shell .service-row-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  min-height: 42px;
+  color: var(--blue);
+  font-size: 12px;
+  text-align: right;
+  text-decoration: underline;
+  text-decoration-color: #a7bbc6;
+  text-underline-offset: 5px;
+}
+
+.site-shell .service-row-cta:hover {
+  color: var(--turquoise);
+}
+
+.site-shell .service-detail-row .service-disclaimer {
+  color: #596d67;
+}
+
+.site-shell .instagram-embed {
+  background: var(--paper);
+}
+
+.site-shell .instagram-preview {
+  justify-content: flex-start;
+  gap: 18px;
+  padding: clamp(24px, 4vw, 42px);
+  border: 1px solid var(--line);
+  border-left: 8px solid var(--blue);
+  background: var(--paper2);
+  color: var(--ink);
+}
+
+.site-shell .instagram-preview::after,
+.site-shell .instagram-preview-retreat-day-two,
+.site-shell .instagram-preview-grief-post {
+  background: none;
+  box-shadow: none;
+}
+
+.site-shell .instagram-preview::after {
+  content: none;
+}
+
+.site-shell .instagram-preview-kicker {
+  color: var(--blue);
+}
+
+.site-shell .instagram-preview-type {
+  border-color: #92aaa8;
+  color: #34574f;
+}
+
+.site-shell .instagram-preview strong {
+  margin-top: auto;
+  color: var(--ink);
+}
+
+.site-shell .instagram-preview-summary {
+  position: relative;
+  z-index: 1;
+  max-width: 540px;
+  color: var(--muted);
+  font-size: max(13px, 0.86em);
+  line-height: 1.65;
+}
+
+.site-shell .instagram-preview-open {
+  justify-content: flex-start;
+  color: var(--blue);
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.site-shell .home-map-link,
+.site-shell .map-directions-link {
+  border: 1px solid var(--line);
+  color: var(--blue);
+}
+
+.site-shell .home-map-link svg,
+.site-shell .map-directions-link svg {
+  color: var(--blue);
+}
+
+.site-shell :is(a, button, [tabindex]):focus-visible {
+  outline: 3px solid #176991;
+  outline-offset: 3px;
+}
+
+.site-shell .review-band :is(a, button, [tabindex]):focus-visible,
+.site-shell .booking-panel :is(a, button, [tabindex]):focus-visible,
+.site-shell .about-cta-band :is(a, button, [tabindex]):focus-visible {
+  outline-color: #f1c84e;
+}
+
+.site-shell a,
+.site-shell button {
+  touch-action: manipulation;
+}
+
+@media (max-width: 900px) {
+  .site-shell .page-banner:not(.with-image) {
+    min-height: 0;
+    padding-top: 68px;
+    padding-bottom: 65px;
+  }
+
+  .site-shell .service-detail-row {
+    grid-template-columns: 34px minmax(0, 1fr) 120px;
+    gap: 9px;
+  }
+}
+
+@media (max-width: 680px) {
+  .site-shell p {
+    font-size: max(13px, 0.86em);
+    line-height: 1.7;
+  }
+
+  .site-shell .topline {
+    font-size: 10px;
+    letter-spacing: 0.04em;
+  }
+
+  .site-shell .topline-right {
+    font-size: 9px;
+  }
+
+  .site-shell .page-banner:not(.with-image) {
+    padding-top: 56px;
+    padding-bottom: 53px;
+  }
+
+  .site-shell .service-detail-row {
+    grid-template-columns: 24px minmax(0, 1fr) 100px;
+    gap: 7px;
+  }
+
+  .site-shell .service-row-cta {
+    min-height: 40px;
+    font-size: 11px;
+    line-height: 1.25;
+  }
+
+  .site-shell .instagram-preview {
+    gap: 15px;
+    padding: 23px;
+  }
+
+  .site-shell .instagram-preview-summary {
+    font-size: 13px;
+  }
+
+  .site-shell .instagram-preview-open {
+    font-size: 12px;
+  }
+}
+
+
+/* Small-screen legibility and source-label finishing details. */
+.site-shell .page-banner-image > span {
+  font-size: 10px;
+  line-height: 1.35;
+  letter-spacing: 0.08em;
+}
+
+.site-shell .visit-contact-list > div > span > small {
+  font-size: 10px;
+}
+
+.site-shell .visit-contact-list > div > span > b,
+.site-shell .visit-contact-list > div > span > a:not(.quiet-link) {
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.site-shell .visit-contact-list .quiet-link,
+.site-shell .instagram-card-head > span,
+.site-shell .instagram-card-head .social-open,
+.site-shell .home-contact-row,
+.site-shell .footer-links a,
+.site-shell .social-credit,
+.site-shell .offering-card .quiet-link,
+.site-shell .journal-card .quiet-link {
+  font-size: 11px;
+}
+
+.site-shell .home-contact-row small {
+  display: block;
+  font-size: 11px;
+}
+
+@media (max-width: 680px) {
+  .site-shell .topline {
+    height: 30px;
+    justify-content: center;
+    padding-left: 12px;
+    padding-right: 12px;
+    font-size: 9px;
+    white-space: nowrap;
+  }
+
+  .site-shell .topline > span:first-child {
+    font-size: 9px;
+    white-space: nowrap;
+  }
+
+  .site-shell .topline-right {
+    display: none;
+  }
+}
+
+
+/* Accent headlines on trust-blue panels use the founder's bright, high-contrast yellow. */
+.site-shell .review-band .display em,
+.site-shell .booking-panel .display em,
+.site-shell .about-cta-band .display em {
+  color: var(--yellow);
+  font-style: normal;
+}
+
+/* Keep editorial and contact supporting text readable at phone widths. */
+.site-shell .page-banner-copy > p,
+.site-shell .article-header > p,
+.site-shell .article-body > section p,
+.site-shell .contact-ways > div:first-child > p,
+.site-shell .about-bridge > div:last-child > p {
+  font-size: max(13px, 0.86em);
+  line-height: 1.7;
+}
+
+
+/* The post preview is a separate, always-visible link, never hidden behind the Instagram iframe. */
+.site-shell .instagram-embed[data-embed-error="true"] {
+  display: none;
+}
+
+.site-shell .instagram-post-fallback {
+  display: block;
+  margin-top: 10px;
+  padding: 16px 19px 18px;
+  border: 1px solid var(--line);
+  border-left: 6px solid var(--blue);
+  background: var(--paper2);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.site-shell .instagram-post-label {
+  display: block;
+  color: var(--blue);
+  font-size: 10px;
+  letter-spacing: 0.1em;
+}
+
+.site-shell .instagram-post-fallback h3 {
+  margin: 7px 0;
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: 21px;
+  font-weight: 400;
+}
+
+.site-shell .instagram-post-fallback p {
+  margin: 0;
+  color: var(--muted);
+  font-size: max(13px, 0.86em);
+  line-height: 1.65;
+}
+
+.site-shell .instagram-post-fallback .instagram-preview-open {
+  margin-top: 11px;
+}
