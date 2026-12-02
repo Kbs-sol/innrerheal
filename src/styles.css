@@ -44,6 +44,10 @@
 @media(max-width:680px){.instagram-preview{min-height:300px;aspect-ratio:auto;padding:28px}.instagram-preview strong{font-size:clamp(36px,11vw,48px)}}
 @media(prefers-reduced-motion:reduce){.instagram-preview strong{transition:none}}
 
+.site-shell .home-hero-visual>img{filter:none}
+.site-shell .home-image-credit{max-width:calc(100% - 32px);padding:8px 10px;background:#234f76e8;color:#fff;line-height:1.35;text-shadow:none}
+@media(max-width:680px){.site-shell .home-image-credit{padding:6px 7px}}
+
 
 /* Owner-supplied Innerheal wordmark and Maps gallery */
 :root{--clay:#78681e;--gold:#c6a239;--olive:#6b6e29;--teal:#24766e}

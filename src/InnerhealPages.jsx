@@ -146,14 +146,14 @@ function VisitTeaser({ data }) {
 }
 
 function HomePage({ data }) {
-  const featured = data.gallery[1] || data.gallery[0];
+  const heroIllustration = '/manus-storage/public/async-images/rmDcn9bQRVwX99xdyIjGyA/image-1.webp';
   return <SiteLayout active="/" contact={data.contact}>
     <main>
       <section className="home-hero page-pad">
         <div className="home-hero-copy"><Eyebrow>INNERHEAL THERAPY CENTRE · BANJARA HILLS</Eyebrow><h1>Therapy in<br/><em>Banjara Hills.</em></h1><p>Individual and couples therapy, group sessions, sound healing, workplace support and school counselling in Hyderabad. Ask the team about format, fees and current availability.</p><div className="button-row"><PrimaryButton href={data.contact.bookingUrl}>Open online booking</PrimaryButton><a className="text-link" href="/services/">Compare services <ArrowDownRight size={16}/></a></div>
           <div className="home-hero-note"><div className="hero-mini-avatars">{data.therapists.map(person => <img key={person.name} src={person.image} alt="" loading="lazy"/>)}</div><span><b>Meet Priyanka Jain & Neha Agarwal</b><small>Innerheal’s co-founders</small></span></div>
         </div>
-        <div className="home-hero-visual"><img src={featured?.src || '/images/therapy-room.jpg'} alt={featured?.alt || 'A calm therapy room with armchairs at Innerheal Therapy Centre.'} fetchPriority="high"/><span className="home-image-credit">PHOTO · INNERHEAL JUSTDIAL LISTING</span><div className="home-image-stamp"><span>INNERHEAL</span><i>BANJARA</i><span className="stamp-sun">HILLS · HYDERABAD</span></div></div>
+        <div className="home-hero-visual"><img src={heroIllustration} alt="Editorial illustration of a therapist listening attentively as a client speaks in a supportive conversation." fetchPriority="high"/><span className="home-image-credit">ILLUSTRATION · A CONVERSATION WHERE YOU’RE HEARD</span></div>
         <a className="home-scroll" href="#support">SCROLL TO SERVICES <ArrowDownRight size={14}/></a><div className="home-hero-micro">BANJARA HILLS <span>·</span> ONLINE & IN PERSON</div>
       </section>
       <TrustStrip data={data}/>
@@ -310,7 +310,7 @@ export function getStructuredData(path) {
     '@id': `${siteOrigin}/#innerheal-therapy`, name: 'InnerHeal Therapy Centre',
     url: siteOrigin, telephone: '+917396435552',
     description: 'Therapy and emotional wellbeing services in Banjara Hills, Hyderabad.',
-    image: `${siteOrigin}/images/therapy-room.jpg`,
+    image: `${siteOrigin}/manus-storage/public/async-images/rmDcn9bQRVwX99xdyIjGyA/image-1.webp`,
     address: { '@type': 'PostalAddress', streetAddress: '1A, No. 8-2-350/13A/3D, Plot No. 37, Road No. 3, near KORA', addressLocality: 'Banjara Hills, Hyderabad', addressRegion: 'Telangana', postalCode: '500082', addressCountry: 'IN' },
     geo: { '@type': 'GeoCoordinates', latitude: 17.4264945, longitude: 78.444474 },
     sameAs: [googleMapsUrl, officialInstagram]

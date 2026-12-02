@@ -7,6 +7,7 @@ import { createServer } from 'vite';
 const root = process.cwd();
 const dist = resolve(root, 'dist');
 const origin = 'https://innerheal-usgqcpk4.manus.space';
+const heroIllustration = `${origin}/manus-storage/public/async-images/rmDcn9bQRVwX99xdyIjGyA/image-1.webp`;
 const esc = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 const routeFile = path => path === '/' ? 'index.html' : path === '/404.html' ? '404.html' : join(path.replace(/^\//, ''), 'index.html');
 const safeJson = value => JSON.stringify(value).replaceAll('<', '\\u003c').replaceAll('>', '\\u003e').replaceAll('&', '\\u0026');
@@ -35,7 +36,7 @@ try {
       .replace(/<meta\s+name="description"\s+content="[^"]*"\s*\/?\s*>/i, `<meta name="description" content="${esc(route.description)}" />`)
       .replace(/<div id="root"><\/div>/, `<div id="root" data-prerendered="true">${markup}</div>`);
     const keywords = route.noindex ? '' : '<meta name="keywords" content="therapy in Hyderabad, therapist Banjara Hills, couples therapy Hyderabad, individual therapy Hyderabad, sound healing Hyderabad, counselling Hyderabad" />';
-    const extra = `\n    <meta name="robots" content="${robots}" />\n    ${keywords}\n    <link rel="canonical" href="${esc(canonical)}" />\n    <meta property="og:type" content="${ogType}" />\n    <meta property="og:site_name" content="Innerheal Therapy" />\n    <meta property="og:title" content="${esc(route.title)}" />\n    <meta property="og:description" content="${esc(route.description)}" />\n    <meta property="og:url" content="${esc(canonical)}" />\n    <meta property="og:image" content="${origin}/images/therapy-room.jpg" />\n    <meta name="twitter:card" content="summary_large_image" />\n    <meta name="twitter:title" content="${esc(route.title)}" />\n    <meta name="twitter:description" content="${esc(route.description)}" />\n    <meta name="twitter:image" content="${origin}/images/therapy-room.jpg" />\n    ${structuredData}\n`;
+    const extra = `\n    <meta name="robots" content="${robots}" />\n    ${keywords}\n    <link rel="canonical" href="${esc(canonical)}" />\n    <meta property="og:type" content="${ogType}" />\n    <meta property="og:site_name" content="Innerheal Therapy" />\n    <meta property="og:title" content="${esc(route.title)}" />\n    <meta property="og:description" content="${esc(route.description)}" />\n    <meta property="og:url" content="${esc(canonical)}" />\n    <meta property="og:image" content="${heroIllustration}" />\n    <meta name="twitter:card" content="summary_large_image" />\n    <meta name="twitter:title" content="${esc(route.title)}" />\n    <meta name="twitter:description" content="${esc(route.description)}" />\n    <meta name="twitter:image" content="${heroIllustration}" />\n    ${structuredData}\n`;
     html = html.replace('</head>', `${extra}  </head>`);
     const output = resolve(dist, routeFile(pagePath));
     await mkdir(dirname(output), { recursive: true });
