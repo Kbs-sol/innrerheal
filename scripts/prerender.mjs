@@ -7,7 +7,7 @@ import { createServer } from 'vite';
 const root = process.cwd();
 const dist = resolve(root, 'dist');
 const origin = 'https://innerheal-usgqcpk4.manus.space';
-const heroIllustration = `${origin}/manus-storage/public/async-images/rmDcn9bQRVwX99xdyIjGyA/image-1.webp`;
+const heroIllustration = `${origin}/images/therapy-conversation-illustration.webp`;
 const esc = value => String(value).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 const routeFile = path => path === '/' ? 'index.html' : path === '/404.html' ? '404.html' : join(path.replace(/^\//, ''), 'index.html');
 const safeJson = value => JSON.stringify(value).replaceAll('<', '\\u003c').replaceAll('>', '\\u003e').replaceAll('&', '\\u0026');
